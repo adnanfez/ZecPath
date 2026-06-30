@@ -1,0 +1,166 @@
+[
+  {
+    "id": "software_engineer",
+    "input_title": "Software Engineer",
+    "parsed": {
+      "job_title": "Software Engineer",
+      "required_skills": [
+        "Docker",
+        "JavaScript",
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "GitHub Actions",
+        "Kubernetes"
+      ],
+      "experience": {
+        "min_years": 3,
+        "max_years": null
+      },
+      "education": [
+        "B.Tech",
+        "B.E."
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build scalable backend services and APIs.",
+        "Collaborate with frontend and product teams."
+      ],
+      "location": "Bengaluru",
+      "employment_type": "Full-Time",
+      "seniority": null
+    }
+  },
+  {
+    "id": "data_scientist",
+    "input_title": "Data Scientist",
+    "parsed": {
+      "job_title": "Data Scientist",
+      "required_skills": [
+        "Machine Learning",
+        "Python",
+        "SQL",
+        "Scikit-Learn",
+        "Spark"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "Deep Learning",
+        "TensorFlow"
+      ],
+      "experience": {
+        "min_years": 4,
+        "max_years": null
+      },
+      "education": [
+        "M.Tech",
+        "PhD"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build predictive models and experimentation pipelines.",
+        "Communicate insights to business stakeholders."
+      ],
+      "location": "Hybrid",
+      "employment_type": "Full-Time",
+      "seniority": null
+    }
+  },
+  {
+    "id": "ai_engineer",
+    "input_title": "AI Engineer",
+    "parsed": {
+      "job_title": "AI Engineer",
+      "required_skills": [
+        "AI",
+        "Computer Vision",
+        "Docker",
+        "FastAPI",
+        "Machine Learning",
+        "NLP",
+        "PyTorch"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "Kubernetes",
+        "Leadership"
+      ],
+      "experience": {
+        "min_years": 2,
+        "max_years": 5
+      },
+      "education": [
+        "B.Tech",
+        "M.Tech"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build NLP and computer vision solutions for enterprise products.",
+        "Deploy model services using FastAPI and Docker."
+      ],
+      "location": "Remote",
+      "employment_type": "Full-Time",
+      "seniority": "Mid-Level"
+    }
+  },
+  {
+    "id": "hr_executive",
+    "input_title": "HR Executive",
+    "parsed": {
+      "job_title": "HR Executive",
+      "required_skills": [
+        "Communication"
+      ],
+      "preferred_skills": [
+        "Problem Solving",
+        "Teamwork"
+      ],
+      "experience": {
+        "min_years": 2,
+        "max_years": null
+      },
+      "education": [
+        "B.Sc",
+        "MBA"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Manage candidate pipeline and interview coordination.",
+        "Partner with hiring managers for role planning."
+      ],
+      "location": "On-Site",
+      "employment_type": "Full-Time",
+      "seniority": null
+    }
+  },
+  {
+    "id": "marketing_manager",
+    "input_title": "Marketing Manager",
+    "parsed": {
+      "job_title": "Marketing Manager",
+      "required_skills": [],
+      "preferred_skills": [
+        "AWS",
+        "Communication",
+        "Leadership"
+      ],
+      "experience": {
+        "min_years": 5,
+        "max_years": 8
+      },
+      "education": [
+        "MBA"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead digital campaigns and growth experiments.",
+        "Coordinate with sales teams to improve funnel conversion."
+      ],
+      "location": "Mumbai",
+      "employment_type": "Contract",
+      "seniority": "Senior"
+    }
+  }
+]

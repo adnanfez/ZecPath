@@ -1,0 +1,27 @@
+[
+  {
+    "id": "software_engineer",
+    "title": "Software Engineer",
+    "jd_text": "Job Title: Software Engineer\nEmployment Type: Full-Time\nLocation: Bengaluru\n\nResponsibilities:\n- Build scalable backend services and APIs.\n- Collaborate with frontend and product teams.\n\nRequirements:\n- 3+ years of experience in Python, JavaScript, SQL, Docker.\n- B.Tech or B.E. in Computer Science.\n\nPreferred Skills:\n- AWS, Kubernetes, GitHub Actions."
+  },
+  {
+    "id": "data_scientist",
+    "title": "Data Scientist",
+    "jd_text": "Role: Data Scientist\nEmployment Type: Full-Time\nLocation: Hybrid\n\nResponsibilities:\n- Build predictive models and experimentation pipelines.\n- Communicate insights to business stakeholders.\n\nRequired Skills:\n- Minimum 4 years with Python, Machine Learning, Scikit-Learn, SQL, Spark.\n- M.Tech or PhD in Statistics, Mathematics, or Computer Science.\n\nPreferred Skills:\n- AWS, Deep Learning, TensorFlow."
+  },
+  {
+    "id": "ai_engineer",
+    "title": "AI Engineer",
+    "jd_text": "Job Title: AI Engineer\nEmployment Type: Full-Time\nLocation: Remote\n\nResponsibilities:\n- Build NLP and computer vision solutions for enterprise products.\n- Deploy model services using FastAPI and Docker.\n\nRequirements:\n- 2-5 years of experience in AI, ML, PyTorch Framework, NLP, Computer Vision.\n- B.Tech/M.Tech in CS or related field.\n\nPreferred Skills:\n- Amazon Web Services, K8s, Leadership."
+  },
+  {
+    "id": "hr_executive",
+    "title": "HR Executive",
+    "jd_text": "Role: HR Executive\nEmployment Type: Full-Time\nLocation: On-Site\n\nResponsibilities:\n- Manage candidate pipeline and interview coordination.\n- Partner with hiring managers for role planning.\n\nRequirements:\n- 2+ years experience in talent acquisition and communication.\n- MBA or B.Sc preferred.\n\nPreferred Skills:\n- Teamwork, Problem Solving."
+  },
+  {
+    "id": "marketing_manager",
+    "title": "Marketing Manager",
+    "jd_text": "Job Title: Marketing Manager\nEmployment Type: Contract\nLocation: Mumbai\n\nResponsibilities:\n- Lead digital campaigns and growth experiments.\n- Coordinate with sales teams to improve funnel conversion.\n\nRequirements:\n- 5-8 years of experience in marketing strategy.\n- MBA required.\n\nPreferred Skills:\n- Leadership, Communication, AWS analytics exposure."
+  }
+]
